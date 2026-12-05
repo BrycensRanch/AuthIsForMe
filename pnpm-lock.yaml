@@ -239,10 +239,10 @@ importers:
         version: 9.1.0
       prettier-plugin-prisma:
         specifier: ^5.0.0
-        version: 5.0.0(prettier@3.10.1)
+        version: 5.0.0(prettier@3.10.2)
       prettier-plugin-sh:
         specifier: ^0.20.0
-        version: 0.20.2(prettier@3.10.1)
+        version: 0.20.2(prettier@3.10.2)
       semantic-release:
         specifier: ^26.0.0
         version: 26.0.1(supports-color@11.0.0)
@@ -507,7 +507,7 @@ importers:
         version: 18.6.0(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(typescript@7.0.2)
       eslint-plugin-prettier:
         specifier: ^5.1.3
-        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1)))(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(prettier@3.10.1)
+        version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1)))(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(prettier@3.10.2)
       eslint-plugin-react:
         specifier: ^7.34.1
         version: 7.37.5(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))
@@ -582,7 +582,7 @@ importers:
         version: 8.5.34
       prettier:
         specifier: ^3.2.5
-        version: 3.10.1
+        version: 3.10.2
       prettier-eslint-cli:
         specifier: ^9.0.0
         version: 9.2.1(jiti@2.7.0)(prettier-eslint@17.1.1(jiti@2.7.0)(supports-color@8.1.1)(typescript@7.0.2))(supports-color@8.1.1)(typescript@7.0.2)
@@ -9740,8 +9740,8 @@ packages:
     peerDependencies:
       prettier: ^3.6.0
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -18419,10 +18419,10 @@ snapshots:
     optionalDependencies:
       typescript: 7.0.2
 
-  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1)))(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(prettier@3.10.1):
+  eslint-plugin-prettier@5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1)))(eslint@10.16.0(jiti@2.7.0)(supports-color@8.1.1))(prettier@3.10.2):
     dependencies:
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
-      prettier: 3.10.1
+      prettier: 3.10.2
       prettier-linter-helpers: 1.0.1
       synckit: 0.12.3
     optionalDependencies:
@@ -21925,7 +21925,7 @@ snapshots:
       eslint: 10.16.0(jiti@2.7.0)(supports-color@8.1.1)
       indent-string: 5.0.0
       loglevel-colored-level-prefix: 1.0.0
-      prettier: 3.10.1
+      prettier: 3.10.2
       pretty-format: 30.5.1
       stable-hash-x: 0.2.0
       tslib: 2.8.1
@@ -21940,18 +21940,18 @@ snapshots:
     dependencies:
       fast-diff: 1.3.0
 
-  prettier-plugin-prisma@5.0.0(prettier@3.10.1):
+  prettier-plugin-prisma@5.0.0(prettier@3.10.2):
     dependencies:
       '@prisma/prisma-schema-wasm': 4.17.0-26.6b0aef69b7cdfc787f822ecd7cdc76d5f1991584
-      prettier: 3.10.1
+      prettier: 3.10.2
 
-  prettier-plugin-sh@0.20.2(prettier@3.10.1):
+  prettier-plugin-sh@0.20.2(prettier@3.10.2):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
-      prettier: 3.10.1
+      prettier: 3.10.2
       sh-syntax: 0.7.0
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   pretty-bytes@5.6.0: {}
 
