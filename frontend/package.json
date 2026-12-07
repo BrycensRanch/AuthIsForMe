@@ -129,7 +129,7 @@
 		"babel-plugin-istanbul": "^8.0.0",
 		"babel-plugin-transform-import-meta": "^3.0.0",
 		"canvas": "^3.0.0",
-		"commitizen": "^5.0.0",
+		"commitizen": "^6.0.0",
 		"commitlint-config-monorepo": "^2.0.2",
 		"concurrently": "^10.0.0",
 		"cross-env": "^10.0.0",
