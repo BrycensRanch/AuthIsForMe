@@ -280,8 +280,8 @@ importers:
         specifier: ^10.4.19
         version: 10.7.1(postcss@8.5.34)
       dotenv-defaults:
-        specifier: ^6.0.0
-        version: 6.0.0
+        specifier: ^7.0.0
+        version: 7.0.0
       flowbite:
         specifier: ^4.0.0
         version: 4.0.2(rollup@4.62.4)
@@ -6191,9 +6191,9 @@ packages:
     resolution: {integrity: sha512-QM8q3zDe58hqUqjraQOmzZ1LIH9SWQJTlEKCH4kJ2oQvLZk7RbQXvtDM2XEq3fwkV9CCvvH4LA0AV+ogFsBM2Q==}
     engines: {node: '>=8'}
 
-  dotenv-defaults@6.0.0:
-    resolution: {integrity: sha512-188MG1/VIYdj9tHfi/CKdkLWprlzIL0djWIVqVAjNHgpFUprIr+zvAQcs3E1gA1ItIiC3DijuQcrasc+cMJdlQ==}
-    engines: {node: '>=18.0.0'}
+  dotenv-defaults@7.0.0:
+    resolution: {integrity: sha512-hphZCSNOY8rpqgOiVaxcgRWVST3cRRqWihNkQB3kFG3vRlRahipNQIidnRlNTmhq8/T7x1VpUMRINpSZpK88hA==}
+    engines: {node: '>=20'}
 
   dotenv-expand@12.0.3:
     resolution: {integrity: sha512-uc47g4b+4k/M/SeaW1y4OApx+mtLWl92l5LMPP0GNXctZqELk+YGgOPIIC5elYmUH4OuoK3JLhuRUYegeySiFA==}
@@ -6210,6 +6210,11 @@ packages:
   dotenv@17.4.2:
     resolution: {integrity: sha512-nI4U3TottKAcAD9LLud4Cb7b2QztQMUEfHbvhTH09bqXTxnSie8WnjPALV/WMCrJZ6UV/qHJ6L03OqO3LcdYZw==}
     engines: {node: '>=12'}
+
+  dotenv@18.0.10:
+    resolution: {integrity: sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A==}
+    engines: {node: '>=12'}
+    hasBin: true
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -17877,9 +17882,9 @@ snapshots:
     dependencies:
       is-obj: 2.0.0
 
-  dotenv-defaults@6.0.0:
+  dotenv-defaults@7.0.0:
     dependencies:
-      dotenv: 16.6.1
+      dotenv: 18.0.10
 
   dotenv-expand@12.0.3:
     dependencies:
@@ -17895,6 +17900,8 @@ snapshots:
   dotenv@16.6.1: {}
 
   dotenv@17.4.2: {}
+
+  dotenv@18.0.10: {}
 
   dunder-proto@1.0.1:
     dependencies:
