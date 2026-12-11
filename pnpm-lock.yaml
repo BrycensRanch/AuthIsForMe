@@ -393,7 +393,7 @@ importers:
         version: 16.5.1
       '@next/env':
         specifier: ^16.0.0
-        version: 16.5.0
+        version: 16.5.1
       '@percy/cli':
         specifier: ^1.28.7
         version: 1.33.1(supports-color@8.1.1)(typescript@7.0.2)
@@ -2739,9 +2739,6 @@ packages:
 
   '@next/env@13.5.11':
     resolution: {integrity: sha512-fbb2C7HChgM7CemdCY+y3N1n8pcTKdqtQLbC7/EQtPdLvlMUT9JX/dBYl8MMZAtYG4uVMyPFHXckb68q/NRwqg==}
-
-  '@next/env@16.5.0':
-    resolution: {integrity: sha512-OjJ76ZNpTqioAHu8DI2MEx5J0hmHwaRHq/rN7KHb0HkjNiryFwvcQ+6hg3WrrFaIBrA7CyyeYm0Sbsy2FQw5uA==}
 
   '@next/env@16.5.1':
     resolution: {integrity: sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==}
@@ -13969,8 +13966,6 @@ snapshots:
       - utf-8-validate
 
   '@next/env@13.5.11': {}
-
-  '@next/env@16.5.0': {}
 
   '@next/env@16.5.1': {}
 
