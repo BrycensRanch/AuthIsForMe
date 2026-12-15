@@ -302,7 +302,7 @@ importers:
         version: 1.10.0
       match-sorter:
         specifier: ^8.0.0
-        version: 8.3.2
+        version: 8.3.3
       next-recompose-plugins:
         specifier: ^3.0.0
         version: 3.0.1(next@16.5.1(@babel/core@8.1.7)(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
@@ -8299,8 +8299,8 @@ packages:
     engines: {node: '>= 12'}
     hasBin: true
 
-  match-sorter@8.3.2:
-    resolution: {integrity: sha512-XR53gtlnlFYooGPyxYyv3QDxeBKjpqWuiGLhcpu9JLs7KbUAU460FpNXBJ4VBy49oRnarPmx9+5y7M9dHzfJaA==}
+  match-sorter@8.3.3:
+    resolution: {integrity: sha512-WyGlAcxgXQQq6fOSWQ+ynMUj+nnAMLa5wowNhNcv3761pzccMW9j3xAmlN781eXfPaWXqhzDjXmk5dEYS2dzBA==}
 
   math-intrinsics@1.1.0:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
@@ -20265,7 +20265,7 @@ snapshots:
 
   marked@3.0.8: {}
 
-  match-sorter@8.3.2:
+  match-sorter@8.3.3:
     dependencies:
       '@babel/runtime': 7.29.7
       remove-accents: 0.5.0
