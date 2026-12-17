@@ -486,7 +486,7 @@ importers:
         version: 10.2.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint-plugin-cypress:
         specifier: ^7.0.0
-        version: 7.2.1(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
+        version: 7.3.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint-plugin-import:
         specifier: ^2.29.1
         version: 2.32.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint-import-resolver-typescript@3.10.1)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -6353,8 +6353,8 @@ packages:
       eslint-import-resolver-webpack:
         optional: true
 
-  eslint-plugin-cypress@7.2.1:
-    resolution: {integrity: sha512-gWTiviFV3BwiOcePshcf925IZoH1WlSL/4tHFdPhmt7TjSMpDlQO61WKUaXDYSd5oJz0Src8quAQGl97VFAmhA==}
+  eslint-plugin-cypress@7.3.0:
+    resolution: {integrity: sha512-sOQ2eCJU3Alv5Y5cNLb+1aGoP5cIWfMxgl8xqtSngYWtzvor8rgkHnvefKWx7O84F0IzAeNy2wNAoMiWEaim8g==}
     peerDependencies:
       '@typescript-eslint/parser': '>=8'
       eslint: '>=10'
@@ -17830,7 +17830,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-cypress@7.2.1(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1)):
+  eslint-plugin-cypress@7.3.0(@typescript-eslint/parser@8.75.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1)):
     dependencies:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       globals: 17.15.0
