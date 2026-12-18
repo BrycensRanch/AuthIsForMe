@@ -393,7 +393,7 @@ importers:
         version: 16.5.3
       '@next/env':
         specifier: ^16.0.0
-        version: 16.5.1
+        version: 16.5.3
       '@percy/cli':
         specifier: ^1.28.7
         version: 1.33.2(supports-color@8.1.1)(typescript@7.0.2)
@@ -2784,6 +2784,9 @@ packages:
 
   '@next/env@16.5.1':
     resolution: {integrity: sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==}
+
+  '@next/env@16.5.3':
+    resolution: {integrity: sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==}
 
   '@next/eslint-plugin-next@16.5.1':
     resolution: {integrity: sha512-3OZEjHBzhqx7EdtYsF0H+u4uDoebQoCsZvnMudKtLV03CYk8dCf2RO+JrvneQHjjlSckQT8QAY7dDE9JRraqrg==}
@@ -13958,6 +13961,8 @@ snapshots:
   '@next/env@13.5.11': {}
 
   '@next/env@16.5.1': {}
+
+  '@next/env@16.5.3': {}
 
   '@next/eslint-plugin-next@16.5.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
     dependencies:
