@@ -269,7 +269,7 @@ importers:
         version: 11.27.0(rollup@4.62.4)(webpack@5.108.4(@swc/core@1.16.31(@swc/helpers@0.5.23))(postcss@8.5.35)(uglify-js@3.19.3))
       '@socialgouv/matomo-next':
         specifier: ^1.9.0
-        version: 1.14.2(next@16.5.3(@babel/core@8.1.8)(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        version: 1.15.1(next@16.5.3(@babel/core@8.1.8)(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@t3-oss/env-nextjs':
         specifier: ^0.13.0
         version: 0.13.11(typescript@7.0.2)(zod@4.6.7)
@@ -3967,9 +3967,9 @@ packages:
   '@snyk/graphlib@2.1.9-patch.3':
     resolution: {integrity: sha512-bBY9b9ulfLj0v2Eer0yFYa3syVeIxVKl2EpxSrsVeT4mjA0CltZyHsF0JjoaGXP27nItTdJS5uVsj1NA+3aE+Q==}
 
-  '@socialgouv/matomo-next@1.14.2':
-    resolution: {integrity: sha512-K7blGIQdkV9+ihxxtR/ABxeMsTTet/MiIluPW7BMkBBmoTOhWKzIfxzjc1MrLvZHC5aInCLeuNdW8hRMi4jkog==}
-    engines: {node: '>=24.0.0', pnpm: '>=10.0.0'}
+  '@socialgouv/matomo-next@1.15.1':
+    resolution: {integrity: sha512-bbVXNV+rq0nK2DXPcnGGJITGWFwHKG1pZ12BUhBiW/wn/d58IWjKKAh4KlFtwVT9RpD4bzlh7Bg1X1LjsAKAfA==}
+    engines: {node: '>=18'}
     peerDependencies:
       next: '>= 13.0.0'
       react: '>= 18.0.0'
@@ -15216,7 +15216,7 @@ snapshots:
       lodash.values: 4.3.0
     optional: true
 
-  '@socialgouv/matomo-next@1.14.2(next@16.5.3(@babel/core@8.1.8)(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@socialgouv/matomo-next@1.15.1(next@16.5.3(@babel/core@8.1.8)(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       next: 16.5.3(@babel/core@8.1.8)(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
