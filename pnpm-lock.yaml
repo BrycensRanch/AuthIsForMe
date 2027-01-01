@@ -399,7 +399,7 @@ importers:
         version: 1.33.2(supports-color@8.1.1)(typescript@7.1.2)
       '@percy/cypress':
         specifier: ^3.1.2
-        version: 3.1.9(cypress@16.7.0)(supports-color@8.1.1)
+        version: 3.1.10(cypress@16.7.0)(supports-color@8.1.1)
       '@swc/core':
         specifier: ^1.5.7
         version: 1.16.32(@swc/helpers@0.5.23)
@@ -3430,8 +3430,8 @@ packages:
     resolution: {integrity: sha512-/on9VcpfuFbBjFzImk+0e6SadzfcriRSEOM7AAdo4C/5nUYjk2BabaBvH63HZe0ahJQC8DAbJrugDpYl9fNr1g==}
     engines: {node: '>=14'}
 
-  '@percy/cypress@3.1.9':
-    resolution: {integrity: sha512-wU0ED+75troq8ZQ8MC3GCv91lxFfd9sklUPq2GulU1swLzuYBjeivWjMfVO5vGmhrv9vsAYlctP89nExdkZv3w==}
+  '@percy/cypress@3.1.10':
+    resolution: {integrity: sha512-RDX/asJR0fixsHOH06K6QECZsmuEzF3Y08fkWVI5BnqkaW2BemyMCi5ImP8fAUK/wLvFOtBpODlncAF7JPv7Ww==}
     peerDependencies:
       cypress: '>=3'
 
@@ -14563,7 +14563,7 @@ snapshots:
       - typescript
       - utf-8-validate
 
-  '@percy/cypress@3.1.9(cypress@16.7.0)(supports-color@8.1.1)':
+  '@percy/cypress@3.1.10(cypress@16.7.0)(supports-color@8.1.1)':
     dependencies:
       '@percy/sdk-utils': 1.32.3-beta.1(supports-color@8.1.1)
       cypress: 16.7.0
